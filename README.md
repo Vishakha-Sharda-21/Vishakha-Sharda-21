@@ -68,7 +68,8 @@ I build practical AI/ML solutions, from classical machine learning models to LLM
 </table>
 
 ---
-
+<details>
+<summary>
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -181,7 +182,7 @@ flowchart LR
 | 👥 **Pair Extraordinaire** | Co-authored merged pull requests |
 
 ---
-
+</summary>
 ## 🎓 Education
 
 - 🎓 **BCA**: Bachelor of Computer Applications
